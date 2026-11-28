@@ -31,7 +31,9 @@ jobs:
           DEPLOY_KEY: ${{ secrets.DEPLOY_KEY }}
         run: |
           install -d -m 700 ~/.ssh
-          printf '%s\n' "$DEPLOY_KEY" > ~/.ssh/id_ed25519
+          # strip Windows line endings and stray spaces that break pasted keys
+          printf '%s\n' "$DEPLOY_KEY" | tr -d '\r' | sed -e 's/[[:space:]]*$//' > ~/.ssh/id_ed25519
+          DEPLOY_HOST="$(printf '%s' "$DEPLOY_HOST" | tr -d '[:space:]')"
           chmod 600 ~/.ssh/id_ed25519
           echo "deploy key fingerprint (compare on the VPS):"
           ssh-keygen -y -f ~/.ssh/id_ed25519 | ssh-keygen -lf - || echo "!! DEPLOY_KEY is not a valid private key"
