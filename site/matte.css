@@ -190,8 +190,8 @@ html[dir="rtl"] .trace { font-family: var(--arabic); font-size: .85rem; line-hei
 .colophon a { color: #45443f; border: 0; }
 html[dir="rtl"] .colophon p { font-family: var(--arabic); font-size: .8rem; letter-spacing: 0; }
 
-/* the idea lines: every idea opens on one bold sentence that states it */
-h3 { font-family: var(--serif); font-weight: 600; font-size: 1.14rem; line-height: 1.35; color: var(--bright);
-  margin: 3.4em 0 .65em; letter-spacing: 0; text-transform: none; scroll-margin-top: 80px; }
+/* the chain: a bold line at each main idea; read alone they make one argument that tightens to the turn */
+h3 { font-family: var(--serif); font-weight: 600; font-size: 1.24rem; line-height: 1.32; color: var(--bright);
+  margin: 4.2em 0 .8em; letter-spacing: 0; text-transform: none; scroll-margin-top: 80px; }
 h2 + h3 { margin-top: 0; }
-html[dir="rtl"] h3 { font-family: var(--arabic); font-size: 1.08rem; line-height: 1.6; }
+html[dir="rtl"] h3 { font-family: var(--arabic); font-size: 1.16rem; line-height: 1.6; }
