@@ -2,7 +2,7 @@
 <figure class="chart" id="furnace">
 <svg viewBox="0 0 320 260" width="320" height="260" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="fu-t fu-d" class="chart-svg">
 <title id="fu-t">One quarter of compute spending by four companies, against a year of Mauritania</title>
-<desc id="fu-d">Horizontal bars on a linear scale, in billions of US dollars: four companies spent 208.7 on computing in the third quarter of 2026; Mauritania's economy was 11.68 in 2025, its state budget 3.51 in 2026, its first year of gas exports 0.237, and recorded remittances 0.0945 in 2024. The last two bars are narrower than one pixel.</desc>
+<desc id="fu-d">Horizontal bars, linear scale, billions of US dollars: 208.7 spent on computing by four companies in Q3 2026; Mauritania's economy 11.68 (2025), state budget 3.51 (2026), first year of gas exports 0.237, recorded remittances 0.0945 (2024).</desc>
 <text class="leg" x="0" y="16">four companies, one quarter</text>
 <text class="val" x="318" y="16" text-anchor="end">$208.7 bn</text>
 <path class="bar s1" d="M0,24H314.0Q318.0,24 318.0,28V36Q318.0,40 314.0,40H0Z"/>

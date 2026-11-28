@@ -2,8 +2,8 @@
 <figure class="chart" id="grid322">
 <svg viewBox="0 0 320 242" width="320" height="242" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="gd-t gd-d" class="chart-svg">
 <title id="gd-t">One chip designer, counted in Mauritanias</title>
-<desc id="gd-d">A single amber square stands for the economy of Mauritania in 2025, 11.68 billion dollars. Below it, 322 squares of the same size make up the market value of Nvidia on 17 November 2026, 3.76 trillion dollars.</desc>
-<rect class="u s2" x="11.5" y="4" width="11" height="11" rx="2"><title>Mauritania · GDP 2025 · $11.68 bn</title></rect>
+<desc id="gd-d">One amber square is the economy of Mauritania in 2025, 11.68 billion dollars; 322 squares of the same size make up Nvidia's market value on 17 November 2026, 3.76 trillion dollars.</desc>
+<rect class="u s2" x="11.5" y="4" width="11" height="11" rx="2"><title>yours · the economy, 2025</title></rect>
 <text class="leg" x="29.5" y="14">yours · the economy, 2025</text>
 <text class="leg" x="11.5" y="44">one chip designer · 322 of yours</text>
 <g><title>Nvidia · market value, 17 November 2026 · $3.76 tn · 322 times the economy of Mauritania</title>
