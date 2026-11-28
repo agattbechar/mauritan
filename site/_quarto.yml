@@ -5,6 +5,9 @@ project:
     - grain.svg
     - fonts/
     - matte.css
+    - glass-1.svg
+    - glass-2.svg
+    - glass-3.svg
 
 format:
   html:
@@ -12,6 +15,7 @@ format:
     css: matte.css
     highlight-style: monochrome
     lang: en
+    include-before-body: nav.html
     include-in-header:
       text: |
         <meta name="color-scheme" content="dark">

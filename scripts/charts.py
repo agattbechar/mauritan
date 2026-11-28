@@ -205,9 +205,81 @@ def growth():
     return g, p, pp
 
 
+# ---------------------------------------------------------------- the furnace
+def furnace():
+    """One quarter of hyperscaler compute spending against a year of Mauritania's
+    largest numbers. Linear scale on purpose: the slivers are the finding."""
+    rows = [  # label, value in USD bn, what the hover says
+        ("four companies, one quarter", 208.7, "Microsoft, Alphabet, Amazon, Meta · capital spending, Q3 2026"),
+        ("your economy, a year", 11.68, "Mauritania · GDP 2025"),
+        ("your state budget, a year", 3.51, "Mauritania · revised budget 2026"),
+        ("your gas, first year", 0.237, "Mauritania · LNG exports 2025"),
+        ("your remittances, a year", 0.0945, "Mauritania · recorded remittances received 2024"),
+    ]
+    L, R = 0, W - 2
+    top, step, bh = 6, 50, 16
+    H = top + step * len(rows) + 4
+    sx = lambda v: (R - L) * v / rows[0][1]
+
+    def money(v):
+        return f"${v:,.1f} bn" if v >= 1 else f"${v:.2f} bn"
+
+    o = [f'<svg viewBox="0 0 {W} {H}" width="{W}" height="{H}" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="fu-t fu-d" class="chart-svg">',
+         '<title id="fu-t">One quarter of compute spending by four companies, against a year of Mauritania</title>',
+         '<desc id="fu-d">Horizontal bars on a linear scale, in billions of US dollars: four companies spent 208.7 on computing in the third quarter of 2026; '
+         "Mauritania's economy was 11.68 in 2025, its state budget 3.51 in 2026, its first year of gas exports 0.237, "
+         'and recorded remittances 0.0945 in 2024. The last two bars are narrower than one pixel.</desc>']
+    for i, (lab, v, hover) in enumerate(rows):
+        y = top + step * i
+        o.append(f'<text class="leg" x="{L}" y="{y + 10}">{lab}</text>')
+        o.append(f'<text class="val" x="{R}" y="{y + 10}" text-anchor="end">{money(v)}</text>')
+        by = y + 18
+        w = sx(v)
+        if w >= 8:
+            d = f"M{L},{by}H{L + w - 4:.1f}Q{L + w:.1f},{by} {L + w:.1f},{by + 4}V{by + bh - 4}Q{L + w:.1f},{by + bh} {L + w - 4:.1f},{by + bh}H{L}Z"
+        else:
+            w = max(w, 1)  # under one pixel: drawn at one, said in the caption
+            d = f"M{L},{by}H{L + w:.2f}V{by + bh}H{L}Z"
+        o.append(f'<path class="bar s1" d="{d}"/>')
+        if i == 0:
+            o.append(f'<text class="note on" x="{L + 8}" y="{by + 12}">your whole economy every 5 days</text>')
+        o.append(f'<rect class="hit" x="{L}" y="{y - 2}" width="{R - L}" height="{step - 4}"><title>{hover} · {money(v)}</title></rect>')
+    o.append("</svg>")
+    cap = ("US dollars, linear scale · bars narrower than one pixel are drawn at one · "
+           "computing: Microsoft, Alphabet, Amazon and Meta, Q3 2026 · Mauritania: GDP 2025, budget 2026, "
+           "LNG exports 2025, recorded remittances 2024")
+    wrap("\n".join(o), cap, "furnace")
+
+
+# ---------------------------------------------------------------- 322
+def grid322():
+    """Nvidia on 17 Nov 2026 as 322 Mauritanian economies; yours drawn once, apart."""
+    cols, n, cell, sq = 23, 322, 13, 11
+    rows_ = -(-n // cols)
+    gx = (W - cols * cell + 2) / 2
+    gy = 58
+    H = gy + rows_ * cell + 2
+    o = [f'<svg viewBox="0 0 {W} {H}" width="{W}" height="{H}" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="gd-t gd-d" class="chart-svg">',
+         '<title id="gd-t">One chip designer, counted in Mauritanias</title>',
+         '<desc id="gd-d">A single amber square stands for the economy of Mauritania in 2025, 11.68 billion dollars. '
+         'Below it, 322 squares of the same size make up the market value of Nvidia on 17 November 2026, 3.76 trillion dollars.</desc>']
+    o.append(f'<rect class="u s2" x="{gx}" y="4" width="{sq}" height="{sq}" rx="2"><title>Mauritania · GDP 2025 · $11.68 bn</title></rect>')
+    o.append(f'<text class="leg" x="{gx + 18}" y="14">yours · the economy, 2025</text>')
+    o.append(f'<text class="leg" x="{gx}" y="44">one chip designer · 322 of yours</text>')
+    o.append('<g><title>Nvidia · market value, 17 November 2026 · $3.76 tn · 322 times the economy of Mauritania</title>')
+    for k in range(n):
+        r, c = divmod(k, cols)
+        o.append(f'<rect class="u s1" x="{gx + c * cell:.1f}" y="{gy + r * cell}" width="{sq}" height="{sq}" rx="2"/>')
+    o.append("</g></svg>")
+    cap = "each square: Mauritania's GDP in 2025, $11.68 bn · Nvidia's market value on 17 November 2026, $3.76 tn"
+    wrap("\n".join(o), cap, "grid322")
+
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     inflation()
+    furnace()
+    grid322()
     g, p, pp = growth()
     econ = per = 1.0
     for a, b, pr in zip(g, p, open(ROOT / "data" / "growth_annual.csv").read().splitlines()[1:]):

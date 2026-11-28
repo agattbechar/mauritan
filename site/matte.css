@@ -70,6 +70,25 @@ pre code a { display: none; }
 .shath { margin: 14vh 0; font-style: italic; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.3; color: var(--bright); }
 .shath p { margin: 0 0 .5em; }
 
+/* the bar: flag and the three glasses, sticky, no scripts */
+html { scroll-behavior: smooth; }
+nav.bar {
+  position: sticky; top: 0; z-index: 50;
+  display: flex; align-items: center; gap: 16px;
+  margin: 0 -22px; padding: 11px 22px 10px;
+  background: var(--bg); border-bottom: 1px solid var(--rule);
+  font-family: var(--mono); font-size: .66rem; letter-spacing: .1em; text-transform: uppercase;
+}
+nav.bar a { color: var(--dim); border: 0; white-space: nowrap; }
+nav.bar a.flag { margin-right: auto; line-height: 0; }
+nav.bar a.flag svg { display: block; width: 30px; height: 20px; }
+@media (hover: hover) { nav.bar a:hover { color: var(--fg); } }
+@media (max-width: 340px) { nav.bar .w { display: none; } }
+h2, .trace { scroll-margin-top: 58px; }
+
+/* the glass at the head of each movement */
+img.glassmark { display: block; width: 36px; height: 56px; margin: 0 0 4.5vh; }
+
 /* verse: arabic poetry, right to left, system naskh fallback */
 .verse { margin: 2.6em 0; text-align: right; font-family: "Noto Naskh Arabic", "Amiri", "Geeza Pro", "Arabic Typesetting", serif; font-size: 1.35rem; line-height: 2; color: var(--bright); }
 .verse p { margin: 0; }
@@ -97,6 +116,9 @@ figure.chart figcaption { margin-top: 12px; font-family: var(--mono); font-size:
 .chart-svg .leg, .chart-svg .val { fill: var(--fg); font-size: 12px; }
 .chart-svg .val.sm { font-size: 10.5px; fill: var(--dim); }
 .chart-svg .note { fill: var(--dim); font-size: 10.5px; font-style: normal; }
+.chart-svg .note.on { fill: var(--bg); }
+.chart-svg .u.s1 { fill: var(--s1); }
+.chart-svg .u.s2 { fill: var(--s2); }
 .chart-svg .line { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
 .chart-svg .line.gap { stroke-dasharray: 1 4; }
 .chart-svg .line.s1 { stroke: var(--s1); }
