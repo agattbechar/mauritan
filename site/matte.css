@@ -74,12 +74,9 @@ pre code a { display: none; }
 
 /* the bar: flag and the three glasses, sticky, no scripts */
 html { scroll-behavior: smooth; }
-/* the flag as a single line: red, green, red, as stacked on the flag (20/60/20), gold at its heart */
-.flagline { position: fixed; top: 0; left: 0; right: 0; height: 5px; z-index: 60; pointer-events: none;
-  background: linear-gradient(to bottom, #b0473b 0 1px, #4a8763 1px 4px, #b0473b 4px 5px); }
-.flagline i { position: absolute; left: 50%; top: 2px; width: 28px; height: 1px; margin-left: -14px; background: #d9b457; }
+/* the flag line is drawn inline in nav*.html so a cached stylesheet cannot hide it */
 nav.bar {
-  position: sticky; top: 5px; z-index: 50;
+  position: sticky; top: 6px; z-index: 50;
   display: flex; align-items: center; gap: 16px;
   margin: 0 -22px; padding: 11px 22px 10px;
   background: var(--bg); border-bottom: 1px solid var(--rule);
@@ -89,8 +86,8 @@ nav.bar a { color: var(--dim); border: 0; white-space: nowrap; }
 nav.bar a.home { margin-right: auto; color: var(--mute); }
 @media (hover: hover) { nav.bar a:hover { color: var(--fg); } }
 @media (max-width: 340px) { nav.bar .w { display: none; } }
-h2, .trace { scroll-margin-top: 62px; }
-body { padding-top: 5px; }
+h2, .trace { scroll-margin-top: 64px; }
+body { padding-top: 6px; }
 
 
 /* verse: arabic poetry, right to left, system naskh fallback */

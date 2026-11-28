@@ -21,6 +21,9 @@ jobs:
 
       - uses: quarto-dev/quarto-actions/setup@v2
 
+      - name: Version the stylesheet so phones fetch the new one
+        run: sed -i "s/__V__/${GITHUB_SHA::7}/g" site/_quarto.yml
+
       - name: Render
         working-directory: site
         run: quarto render
