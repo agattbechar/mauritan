@@ -37,6 +37,7 @@ jobs:
           chmod 600 ~/.ssh/id_ed25519
           echo "deploy key fingerprint (compare on the VPS):"
           ssh-keygen -y -f ~/.ssh/id_ed25519 | ssh-keygen -lf - || echo "!! DEPLOY_KEY is not a valid private key"
-          ssh-keyscan -H "$DEPLOY_HOST" >> ~/.ssh/known_hosts 2>/dev/null
-          ssh -o BatchMode=yes -o ConnectTimeout=15 "$DEPLOY_USER@$DEPLOY_HOST" "test -w $DEPLOY_PATH && echo ssh ok, path writable || echo '!! path not writable'"
+          echo "reaching $DEPLOY_HOST:22 ..."
+          timeout 20 ssh-keyscan -T 15 -H "$DEPLOY_HOST" >> ~/.ssh/known_hosts || { echo "!! cannot reach SSH on $DEPLOY_HOST:22 from GitHub (firewall / fail2ban?)"; exit 1; }
+          ssh -o BatchMode=yes -o ConnectTimeout=15 -v "$DEPLOY_USER@$DEPLOY_HOST" "test -w $DEPLOY_PATH && echo ssh ok, path writable || echo '!! path not writable'"
           rsync -az --delete site/_site/ "$DEPLOY_USER@$DEPLOY_HOST:$DEPLOY_PATH"
