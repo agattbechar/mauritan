@@ -1,0 +1,82 @@
+/* Nocturne II — matte. No framework, no scripts. */
+@font-face { font-family: "Newsreader"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/newsreader-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Newsreader"; font-style: italic; font-weight: 400; font-display: swap; src: url("fonts/newsreader-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2"); }
+
+:root {
+  --bg: #1e1e1d;      /* darkly's #222, warmed and lowered */
+  --fg: #dedcd5;      /* never pure white */
+  --bright: #ece9e1;
+  --dim: #8c8a83;
+  --mute: #5c5b56;
+  --rule: #34332f;
+  --accent: #5d7fa3;  /* darkly's steel blue, muted */
+  --value: #9fb3c8;
+  --serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+html, body { margin: 0; padding: 0; background: var(--bg); color: var(--fg); overflow-x: hidden; }
+body {
+  font-family: var(--serif); font-size: 1.18rem; line-height: 1.65;
+  text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased;
+  max-width: 640px; margin: 0 auto; padding: 0 22px;
+}
+
+/* film grain: what makes a screen read as matte */
+body::after {
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 9999;
+  background-image: url("grain.svg"); opacity: .08; mix-blend-mode: overlay;
+}
+
+#title-block-header { margin: 18vh 0 14vh; }
+h1.title { font-weight: 400; font-size: clamp(2.6rem, 9vw, 4.2rem); line-height: 1.02; letter-spacing: -.015em; margin: 0; }
+p.subtitle { color: var(--dim); font-style: italic; font-size: 1.15rem; margin-top: 1.2rem; }
+
+.stamp p {
+  display: flex; justify-content: space-between; gap: 12px; margin: 0;
+  font-family: var(--mono); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--mute);
+}
+
+h2 {
+  font-family: var(--mono); font-size: .78rem; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--dim); font-weight: 400;
+  border-top: 1px solid var(--rule); padding-top: 14px; margin: 22vh 0 7vh;
+}
+
+p { margin: 0 0 1.4em; }
+em { color: var(--bright); }
+a { color: var(--value); text-decoration: none; border-bottom: 1px solid var(--rule); }
+
+/* data: config-file blocks */
+div.sourceCode, pre { background: transparent; margin: 2.6em 0; }
+pre {
+  font-family: var(--mono); font-size: .8rem; line-height: 1.85; color: var(--fg);
+  white-space: pre-wrap; word-break: break-word;
+  border-left: 1px solid var(--rule); padding: 0 0 0 16px;
+}
+pre code { font-family: inherit; }
+pre code span { color: inherit; font-weight: 400; font-style: normal; text-decoration: none; }
+pre code span.co { color: var(--mute); }
+pre code span.fu, pre code span.kw { color: var(--dim); }
+pre code span.at, pre code span.dv, pre code span.st, pre code span.fl, pre code span.dt { color: var(--value); }
+pre code > span { display: inline; }
+pre code a { display: none; }
+
+/* shath: the ecstatic rupture */
+.shath { margin: 14vh 0; font-style: italic; font-size: clamp(1.5rem, 5.4vw, 2.1rem); line-height: 1.3; color: var(--bright); }
+.shath p { margin: 0 0 .5em; }
+
+/* the exit trace */
+.trace { margin: 30vh 0 12vh; padding-top: 14px; border-top: 1px solid var(--rule); font-family: var(--mono); font-size: .75rem; color: var(--mute); letter-spacing: .04em; }
+.trace p { margin: 0; }
+.trace a { color: var(--dim); }
+
+::selection { background: var(--accent); color: var(--bg); }
+
+/* pandoc highlight overrides */
+div.sourceCode, pre.sourceCode, pre code { overflow: visible !important; white-space: pre-wrap !important; }
+pre code > span { white-space: pre-wrap !important; }
+pre code span.co { font-style: normal !important; }

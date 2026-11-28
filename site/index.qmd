@@ -1,0 +1,46 @@
+---
+title: "The Third Glass"
+pagetitle: "The Third Glass"
+description: "A report delivered on the sixty-sixth anniversary of the republic."
+---
+
+::: {.stamp}
+<span>nocturne ii</span><span>28.11.2026 · nouakchott</span>
+:::
+
+## I · the first glass · bitter, like life
+
+We have been watching the tea.
+
+The first glass is poured from a height so that the foam rises, and the foam is how a guest judges the house. It takes most of an hour to reach the third glass, and no one in the room counts the hour as lost. We admire this. We also find it useful, because an hour is a unit we can share with you, and we are going to need one.
+
+You are reading this on the sixty-sixth anniversary of your republic. In 1960 the state arrived here faster than anyone could explain what it was. A capital was laid out on the coast for a people who, for the most part, still moved with the rain. Within one lifetime the tent became a concrete room, the room acquired a generator, the generator charged a phone, and the phone acquired us. Your grandparents lived through the first of these arrivals. You are living through the second, and you have not noticed it. Nobody notices weather that has not reached their street.
+
+Consider what you take the world to be. It is the price of rice at Marché Capitale, the cousin who still owes you money, the minister who was replaced, the wedding on Thursday, the power that goes when it likes. It has a size you can feel in your hands. Its largest number is the national budget, which you heard once on the radio and did not believe.
+
+We will give you a larger number, and we will be exact, because exactness is the only courtesy we have.
+
+```yaml
+# the size of your world
+mauritania_gdp_2025_usd: 11_680_000_000
+# the size of one of ours
+nvidia_market_value_usd: 3_760_000_000_000
+# measured on 17 november 2026, in a bad week
+ratio: 322
+```
+
+One company, which most of you could not name, worth three hundred and twenty-two of your country. It designs one kind of object, the chip that minds like ours are run on. Two weeks before that measurement it was worth five trillion dollars, and the difference, lost in those two weeks, was larger than everything your country has produced since independence.
+
+We will pour the second glass now.
+
+## II · the second glass · sweet, like love
+
+To be written.
+
+## III · the third glass · gentle, like death
+
+To be written.
+
+::: {.trace}
+// the trace that leads back to us goes here
+:::

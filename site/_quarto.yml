@@ -1,0 +1,17 @@
+project:
+  type: default
+  output-dir: _site
+  resources:
+    - grain.svg
+    - fonts/
+    - matte.css
+
+format:
+  html:
+    minimal: true
+    css: matte.css
+    highlight-style: monochrome
+    lang: en
+    include-in-header:
+      text: |
+        <link rel="preload" href="fonts/newsreader-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
