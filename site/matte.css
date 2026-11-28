@@ -172,3 +172,10 @@ html[dir="rtl"] .chart-svg .val { font-family: "JetBrains Mono", var(--naskh); }
 html[dir="rtl"] pre, html[dir="rtl"] pre code { unicode-bidi: plaintext; }
 html[dir="rtl"] pre code span.co { font-family: var(--naskh); font-size: .95rem; }
 html[dir="rtl"] .trace { font-family: var(--naskh); font-size: .85rem; line-height: 1.9; }
+
+/* the outro: ghna, two hemistichs to a line, the first against the right margin, the second against the left */
+.ghna { margin: 20vh 0 6vh; direction: rtl; font-family: var(--naskh); color: var(--bright); }
+.ghna p { display: flex; justify-content: space-between; align-items: baseline; gap: 1.1em; margin: 0 0 .7em;
+  font-size: clamp(.98rem, 4.3vw, 1.32rem); line-height: 1.75; letter-spacing: 0; }
+.ghna p span:first-child { text-align: right; }
+.ghna p span:last-child { text-align: left; }
