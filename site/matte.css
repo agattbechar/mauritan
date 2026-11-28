@@ -2,7 +2,7 @@
 @font-face { font-family: "Newsreader"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/newsreader-latin-400-normal.woff2") format("woff2"); }
 @font-face { font-family: "Newsreader"; font-style: italic; font-weight: 400; font-display: swap; src: url("fonts/newsreader-latin-400-italic.woff2") format("woff2"); }
 @font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "Noto Naskh Arabic"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/noto-naskh-arabic-arabic-400-normal.woff2") format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F; }
+@font-face { font-family: "Mauritan Arabic"; font-style: normal; font-weight: 400; font-display: swap; src: local("SF Arabic"), url("fonts/noto-sans-arabic-arabic-400-normal.woff2") format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F; }
 
 :root {
   color-scheme: dark;
@@ -14,9 +14,10 @@
   --rule: #34332f;
   --accent: #5d7fa3;  /* darkly's steel blue, muted */
   --value: #9fb3c8;
-  --serif: "Newsreader", "Noto Naskh Arabic", Georgia, "Times New Roman", serif;
-  --mono: "JetBrains Mono", "Noto Naskh Arabic", ui-monospace, Menlo, Consolas, monospace;
-  --naskh: "Noto Naskh Arabic", "Amiri", "Geeza Pro", serif;
+  --serif: "Newsreader", "Mauritan Arabic", Georgia, "Times New Roman", serif;
+  --mono: "JetBrains Mono", "Mauritan Arabic", ui-monospace, Menlo, Consolas, monospace;
+  /* arabic: Apple's system face (SF Arabic) where it exists, Noto Sans Arabic everywhere else */
+  --arabic: -apple-system, "SF Arabic", "Mauritan Arabic", system-ui, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -90,8 +91,8 @@ h2, .trace { scroll-margin-top: 64px; }
 body { padding-top: 6px; }
 
 
-/* verse: arabic poetry, right to left, system naskh fallback */
-.verse { margin: 2.6em 0; text-align: right; font-family: "Noto Naskh Arabic", "Amiri", "Geeza Pro", "Arabic Typesetting", serif; font-size: 1.35rem; line-height: 2; color: var(--bright); }
+/* verse: arabic poetry, right to left */
+.verse { margin: 2.6em 0; text-align: right; font-family: var(--arabic); font-size: 1.35rem; line-height: 2; color: var(--bright); }
 .verse p { margin: 0; }
 
 /* the exit trace */
@@ -150,32 +151,33 @@ figure.chart figcaption { margin-top: 12px; font-family: var(--mono); font-size:
 /* charts keep their own geometry in every language */
 figure.chart svg { direction: ltr; }
 
-/* arabic: naskh, right to left, never letter-spaced (spacing breaks the joins), no false italics */
-html[dir="rtl"] body { font-family: var(--naskh); font-size: 1.22rem; line-height: 2; }
-html[dir="rtl"] h1.title { font-family: var(--naskh); letter-spacing: 0; line-height: 1.35; }
-html[dir="rtl"] h2 { font-family: var(--naskh); font-size: 1rem; letter-spacing: 0; text-transform: none; }
-html[dir="rtl"] .stamp p, html[dir="rtl"] .langs p { font-family: var(--naskh); font-size: .9rem; letter-spacing: 0; text-transform: none; }
-html[dir="rtl"] nav.bar { font-family: var(--naskh); font-size: .9rem; letter-spacing: 0; text-transform: none; padding-top: 8px; padding-bottom: 7px; }
+/* arabic: right to left, never letter-spaced (spacing breaks the joins), no false italics */
+html[dir="rtl"] body { font-family: var(--arabic); font-size: 1.14rem; line-height: 1.95; }
+html[dir="rtl"] h1.title { font-family: var(--arabic); letter-spacing: 0; line-height: 1.35; }
+html[dir="rtl"] h2 { font-family: var(--arabic); font-size: 1rem; letter-spacing: 0; text-transform: none; }
+html[dir="rtl"] .stamp p, html[dir="rtl"] .langs p { font-family: var(--arabic); font-size: .9rem; letter-spacing: 0; text-transform: none; }
+html[dir="rtl"] nav.bar { font-family: var(--arabic); font-size: .9rem; letter-spacing: 0; text-transform: none; padding-top: 8px; padding-bottom: 7px; }
 html[dir="rtl"] nav.bar a.home { margin-right: 0; margin-left: auto; }
 html[dir="rtl"] em, html[dir="rtl"] .shath { font-style: normal; }
 html[dir="rtl"] em { color: var(--bright); }
 html[dir="rtl"] .shath { font-size: clamp(1.45rem, 5.2vw, 1.95rem); line-height: 1.75; }
 html[dir="rtl"] div.sourceCode, html[dir="rtl"] pre { direction: ltr; text-align: left; }
-html[dir="rtl"] figure.chart figcaption { font-family: var(--naskh); font-size: .82rem; letter-spacing: 0; line-height: 1.8; }
-html[dir="rtl"] .sources { font-family: var(--naskh); font-size: .8rem; letter-spacing: 0; line-height: 1.9; }
+html[dir="rtl"] figure.chart figcaption { font-family: var(--arabic); font-size: .82rem; letter-spacing: 0; line-height: 1.8; }
+html[dir="rtl"] .sources { font-family: var(--arabic); font-size: .8rem; letter-spacing: 0; line-height: 1.9; }
 html[dir="rtl"] .trace { font-size: .8rem; letter-spacing: 0; }
 html[dir="rtl"] .verse { text-align: right; }
 html[dir="rtl"] blockquote { border-left: 0; }
-/* arabic inside mono contexts: the mono font's wide space breaks the line, so naskh carries the words */
-html[dir="rtl"] .chart-svg .leg, html[dir="rtl"] .chart-svg .val, html[dir="rtl"] .chart-svg .note { font-family: var(--naskh); font-size: 13px; }
-html[dir="rtl"] .chart-svg .val { font-family: "JetBrains Mono", var(--naskh); }
+/* arabic inside mono contexts: the mono font's wide space breaks the line, so the arabic face carries the words */
+html[dir="rtl"] .chart-svg .leg, html[dir="rtl"] .chart-svg .val, html[dir="rtl"] .chart-svg .note { font-family: var(--arabic); font-size: 13px; }
+html[dir="rtl"] .chart-svg .val { font-family: "JetBrains Mono", var(--arabic); }
 html[dir="rtl"] pre, html[dir="rtl"] pre code { unicode-bidi: plaintext; }
-html[dir="rtl"] pre code span.co { font-family: var(--naskh); font-size: .95rem; }
-html[dir="rtl"] .trace { font-family: var(--naskh); font-size: .85rem; line-height: 1.9; }
+html[dir="rtl"] pre code span.co { font-family: var(--arabic); font-size: .95rem; }
+html[dir="rtl"] .trace { font-family: var(--arabic); font-size: .85rem; line-height: 1.9; }
 
-/* the outro: ghna, two hemistichs to a line, the first against the right margin, the second against the left */
-.ghna { margin: 20vh 0 6vh; direction: rtl; font-family: var(--naskh); color: var(--bright); }
-.ghna p { display: flex; justify-content: space-between; align-items: baseline; gap: 1.1em; margin: 0 0 .7em;
-  font-size: clamp(.98rem, 4.3vw, 1.32rem); line-height: 1.75; letter-spacing: 0; }
-.ghna p span:first-child { text-align: right; }
-.ghna p span:last-child { text-align: left; }
+/* the outro: ghna, compact, two hemistichs to a line in two tight columns against the right margin */
+.ghna { margin: 20vh 0 6vh; direction: rtl; font-family: var(--arabic); color: var(--bright);
+  display: grid; grid-template-columns: max-content max-content; column-gap: 1.6em; row-gap: .1em; justify-content: start;
+  font-size: clamp(.95rem, 4.1vw, 1.2rem); line-height: 1.9; letter-spacing: 0; }
+.ghna p { display: contents; }
+.ghna p span { white-space: nowrap; }
+@media (max-width: 350px) { .ghna { grid-template-columns: 1fr; } .ghna p span:last-child { padding-right: 1.4em; margin-bottom: .4em; } }

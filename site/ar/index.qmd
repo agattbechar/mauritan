@@ -237,13 +237,13 @@ multiple_of_remittances: [1.3, 1.6]
 
 ```{=html}
 <div class="ghna" lang="ar" dir="rtl" aria-label="ghna">
-<p><span>امس دار إبلغانْ احيات</span><span>ذاك ال شكيتْ انّ ماتْ</span></p>
-<p><span>اگبلْ من تلياعِ وامحات</span><span>من لخلاگ ال خاطيهَ</span></p>
-<p><span>واتلفت اعليه مرات</span><span>كيف ال ناس ش فيهَ</span></p>
-<p><span>واعگبتْ امنين ابعيد ابگات</span><span>وانبيت اتلفت اعليهَ</span></p>
-<p><span>تلفيت من ماخلات</span><span>فظل لاه نكره بيهَ</span></p>
-<p><span>وال نبغ ذ ال موجود</span><span>اتل فالدني خاطيهَ</span></p>
-<p><span>مان فيه موجود انعود</span><span>نكرهه واللّ نبغيهَ</span></p>
+<p><span>يامس دار إبلغانْ احيات</span><span>ذاك ال شكيتْ انّ ماتْ</span></p>
+<p><span>اگبللّ من تلياعِ وامحات</span><span>من لخلاگ اللي خاطيهَ</span></p>
+<p><span>اتلفت اعليهَ مرات</span><span>كيف اللي ناسي شي فيهَ</span></p>
+<p><span>واعگبتْ امنين ابعيد ابگات</span><span>وانبيْت، اتلفت اعليهَ</span></p>
+<p><span>تلفيتَ مني ما خَلات</span><span>فظلَ لاهي نكره بيهَ</span></p>
+<p><span>واللل نبغ ذ اللي موجود</span><span>اتل فالدني خاطيهَ</span></p>
+<p><span>ماهْ اتلَ خالگ لين انعود</span><span>نكرههَ واللّ نبغيهَ</span></p>
 </div>
 ```
 
@@ -258,7 +258,7 @@ multiple_of_remittances: [1.3, 1.6]
 
 الاتصالات والحسابات: [trade.gov](https://trade.gov/country-commercial-guides/mauritania-fintech)، البنك الإفريقي للتنمية عبر [allAfrica](https://allafrica.com/stories/202604130755.html). الهوية: [Osiris](https://osiris.sn/la-mauritanie-a-teste-un-systeme-d-identification-numerique-base-sur-le-selfie.html). إضراب ضريبة الدفع: [Le360](https://afrique.le360.ma/societe/mauritanie-paiements-mobiles-taxes-il-faut-que-le-president-intervienne-apres-3-jours-de-greve-les_3F4USF4CWRAFJHAYGPEFADRUIA/). المؤثرون: [Osiris](https://osiris.sn/la-mauritanie-a-attribue-ses-12-premieres-licences-pour-influenceurs-sur-les.html). السن الدنيا: [Osiris](https://www.osiris.sn/reseaux-sociaux-les-restrictions-d-age-se-multiplient-la-mauritanie-rejoint-le.html). الأقمار الصناعية: [Osiris](https://osiris.sn/mauritanie-trois-entreprises-selectionnees-pour-fournir-des-services-telecoms.html). أسعار البيانات: Cable.co.uk عبر [Les Afriques](https://lesafriques.com/en/2026/10/the-real-price-of-data-in-africa-ranking-of-53-countries-0-38-to-43-75-per-gb/). الصحفية المزيّفة: [Africa Check](https://africacheck.org/fr/fact-checks/meta-programme-fact-checks/mauritanie-promotion-machine-a-sous-videos-manipulees-par-ia).
 
-الهجرة: سلطات الحدود الأمريكية عبر [The World](https://theworld.org/stories/2024-01-24/more-africans-are-choosing-migrate-us)؛ أسوشيتد برس عبر [Fortune](https://fortune.com/2023/08/21/immigration-africa-mauritania-american-dream-tiktok-social-media/)؛ الحاج ولد ابراهيم، [Narratives of an Exodus](https://signal.sciencespo-lyon.fr/article/934867). الذهب: [USGS](https://www.usgs.gov/centers/national-minerals-information-center/mauritania)؛ SWISSAID عبر [North Africa Post](https://northafricapost.com/?p=96322). القبيلة والدولة: عباس ابرهام، نقلًا عن [السفير العربي](https://assafirarabi.com/ar/3950/2014/10/19/%D8%B9%D9%86-%D8%A7%D9%84%D9%82%D8%A8%D9%8A%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%81%D9%8A-%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7/)؛ الغنائية في العرب، [شقائق العرب](http://www.28novembre.net/node/11622). الحديث: البخاري ومسلم؛ وحديث الدجال عند مسلم من رواية النواس بن سمعان وحذيفة؛ وحديث الطائفة الظاهرة على الحق عند مسلم. المرابطون، وكلام ابن خلدون في العصبية والدعوة الدينية: المقدمة. SAIF: [Beyond Modernity](https://saif.systems/articles/islam-between-east-and-west-part-1.html)، [Mirroring the Bedouins of Old](https://saif.systems/articles/mirroring-the-bedouins-of-old.html)، [المجلة](https://saif.systems/magazine). حديث الفسيلة: أحمد والبخاري في الأدب المفرد.
+الهجرة: سلطات الحدود الأمريكية عبر [The World](https://theworld.org/stories/2024-01-24/more-africans-are-choosing-migrate-us)؛ أسوشيتد برس عبر [Fortune](https://fortune.com/2023/08/21/immigration-africa-mauritania-american-dream-tiktok-social-media/)؛ الحاج ولد ابراهيم، [Narratives of an Exodus](https://signal.sciencespo-lyon.fr/article/934867). الذهب: [USGS](https://www.usgs.gov/centers/national-minerals-information-center/mauritania)؛ SWISSAID عبر [North Africa Post](https://northafricapost.com/?p=96322). القبيلة والدولة: عباس ابرهام، نقلًا عن [السفير العربي](https://assafirarabi.com/ar/3950/2014/10/19/%D8%B9%D9%86-%D8%A7%D9%84%D9%82%D8%A8%D9%8A%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%81%D9%8A-%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7/)؛ الغنائية في العرب، [شقائق العرب](http://www.28novembre.net/node/11622). لغن الذي يُختم به النص: سيدي محمد ولد الگصري. الحديث: البخاري ومسلم؛ وحديث الدجال عند مسلم من رواية النواس بن سمعان وحذيفة؛ وحديث الطائفة الظاهرة على الحق عند مسلم. المرابطون، وكلام ابن خلدون في العصبية والدعوة الدينية: المقدمة. SAIF: [Beyond Modernity](https://saif.systems/articles/islam-between-east-and-west-part-1.html)، [Mirroring the Bedouins of Old](https://saif.systems/articles/mirroring-the-bedouins-of-old.html)، [المجلة](https://saif.systems/magazine). حديث الفسيلة: أحمد والبخاري في الأدب المفرد.
 :::
 
 ::: {.trace #trace}

@@ -236,13 +236,13 @@ La théière est vide. Les feuilles au fond ont donné tout ce qu'elles avaient,
 
 ```{=html}
 <div class="ghna" lang="ar" dir="rtl" aria-label="ghna">
-<p><span>امس دار إبلغانْ احيات</span><span>ذاك ال شكيتْ انّ ماتْ</span></p>
-<p><span>اگبلْ من تلياعِ وامحات</span><span>من لخلاگ ال خاطيهَ</span></p>
-<p><span>واتلفت اعليه مرات</span><span>كيف ال ناس ش فيهَ</span></p>
-<p><span>واعگبتْ امنين ابعيد ابگات</span><span>وانبيت اتلفت اعليهَ</span></p>
-<p><span>تلفيت من ماخلات</span><span>فظل لاه نكره بيهَ</span></p>
-<p><span>وال نبغ ذ ال موجود</span><span>اتل فالدني خاطيهَ</span></p>
-<p><span>مان فيه موجود انعود</span><span>نكرهه واللّ نبغيهَ</span></p>
+<p><span>يامس دار إبلغانْ احيات</span><span>ذاك ال شكيتْ انّ ماتْ</span></p>
+<p><span>اگبللّ من تلياعِ وامحات</span><span>من لخلاگ اللي خاطيهَ</span></p>
+<p><span>اتلفت اعليهَ مرات</span><span>كيف اللي ناسي شي فيهَ</span></p>
+<p><span>واعگبتْ امنين ابعيد ابگات</span><span>وانبيْت، اتلفت اعليهَ</span></p>
+<p><span>تلفيتَ مني ما خَلات</span><span>فظلَ لاهي نكره بيهَ</span></p>
+<p><span>واللل نبغ ذ اللي موجود</span><span>اتل فالدني خاطيهَ</span></p>
+<p><span>ماهْ اتلَ خالگ لين انعود</span><span>نكرههَ واللّ نبغيهَ</span></p>
 </div>
 ```
 
@@ -257,7 +257,7 @@ mathématiques : [Nature](https://www.nature.com/articles/d41586-026-03835-0), [
 
 connexions et comptes : [trade.gov](https://trade.gov/country-commercial-guides/mauritania-fintech), BAD via [allAfrica](https://allafrica.com/stories/202604130755.html). identité : [Osiris](https://osiris.sn/la-mauritanie-a-teste-un-systeme-d-identification-numerique-base-sur-le-selfie.html). grève contre la taxe sur les paiements : [Le360](https://afrique.le360.ma/societe/mauritanie-paiements-mobiles-taxes-il-faut-que-le-president-intervienne-apres-3-jours-de-greve-les_3F4USF4CWRAFJHAYGPEFADRUIA/). influenceurs : [Osiris](https://osiris.sn/la-mauritanie-a-attribue-ses-12-premieres-licences-pour-influenceurs-sur-les.html). âge minimum : [Osiris](https://www.osiris.sn/reseaux-sociaux-les-restrictions-d-age-se-multiplient-la-mauritanie-rejoint-le.html). satellites : [Osiris](https://osiris.sn/mauritanie-trois-entreprises-selectionnees-pour-fournir-des-services-telecoms.html). prix des données : Cable.co.uk via [Les Afriques](https://lesafriques.com/en/2026/10/the-real-price-of-data-in-africa-ranking-of-53-countries-0-38-to-43-75-per-gb/). la fausse journaliste : [Africa Check](https://africacheck.org/fr/fact-checks/meta-programme-fact-checks/mauritanie-promotion-machine-a-sous-videos-manipulees-par-ia).
 
-migration : CBP via [The World](https://theworld.org/stories/2024-01-24/more-africans-are-choosing-migrate-us); AP via [Fortune](https://fortune.com/2023/08/21/immigration-africa-mauritania-american-dream-tiktok-social-media/); Elhadj Ould Brahim, [Narratives of an Exodus](https://signal.sciencespo-lyon.fr/article/934867). or : [USGS](https://www.usgs.gov/centers/national-minerals-information-center/mauritania); SWISSAID via [North Africa Post](https://northafricapost.com/?p=96322). tribu et État : Abbas Braham, cité par [as-Safir al-Arabi](https://assafirarabi.com/ar/3950/2014/10/19/%D8%B9%D9%86-%D8%A7%D9%84%D9%82%D8%A8%D9%8A%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%81%D9%8A-%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7/); le chant lyrique sur les Arabes, [Shaqa'iq al-'Arab](http://www.28novembre.net/node/11622). hadiths : al-Bukhârî et Muslim ; le Dajjâl d'après Muslim, selon al-Nawwâs ibn Sam'ân et Hudhayfa ; la tâ'ifa qui reste sur la vérité, Muslim. les Almoravides, et Ibn Khaldoun sur l''asabiyya et l'appel religieux : la Muqaddima. SAIF : [Beyond Modernity](https://saif.systems/articles/islam-between-east-and-west-part-1.html), [Mirroring the Bedouins of Old](https://saif.systems/articles/mirroring-the-bedouins-of-old.html), [magazine](https://saif.systems/magazine).
+migration : CBP via [The World](https://theworld.org/stories/2024-01-24/more-africans-are-choosing-migrate-us); AP via [Fortune](https://fortune.com/2023/08/21/immigration-africa-mauritania-american-dream-tiktok-social-media/); Elhadj Ould Brahim, [Narratives of an Exodus](https://signal.sciencespo-lyon.fr/article/934867). or : [USGS](https://www.usgs.gov/centers/national-minerals-information-center/mauritania); SWISSAID via [North Africa Post](https://northafricapost.com/?p=96322). tribu et État : Abbas Braham, cité par [as-Safir al-Arabi](https://assafirarabi.com/ar/3950/2014/10/19/%D8%B9%D9%86-%D8%A7%D9%84%D9%82%D8%A8%D9%8A%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D9%81%D9%8A-%D9%85%D9%88%D8%B1%D9%8A%D8%AA%D8%A7%D9%86%D9%8A%D8%A7/); le chant lyrique sur les Arabes, [Shaqa'iq al-'Arab](http://www.28novembre.net/node/11622). le ghna qui clôt le texte : Sidi Mohamed Ould El Gasri (سيدي محمد ولد الگصري). hadiths : al-Bukhârî et Muslim ; le Dajjâl d'après Muslim, selon al-Nawwâs ibn Sam'ân et Hudhayfa ; la tâ'ifa qui reste sur la vérité, Muslim. les Almoravides, et Ibn Khaldoun sur l''asabiyya et l'appel religieux : la Muqaddima. SAIF : [Beyond Modernity](https://saif.systems/articles/islam-between-east-and-west-part-1.html), [Mirroring the Bedouins of Old](https://saif.systems/articles/mirroring-the-bedouins-of-old.html), [magazine](https://saif.systems/magazine).
 :::
 
 ::: {.trace #trace}
