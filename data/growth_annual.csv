@@ -1,0 +1,7 @@
+year,real_gdp_growth,population_growth,projected,growth_source,population_source
+2021,0.7,2.887,0,"IMF, June 2026 (ECF/EFF request, selected indicators)","World Bank WDI, SP.POP.GROW"
+2022,6.8,2.930,0,"IMF, June 2026","World Bank WDI"
+2023,6.8,2.967,0,"IMF, June 2026","World Bank WDI"
+2024,6.3,2.884,0,"IMF, June 2026","World Bank WDI"
+2025,3.6,2.9,0,"World Bank country overview (Oct 2026) and IMF WEO (Oct 2026), both 3.6","implied by World Bank: 3.6 headline, 0.7 per capita"
+2026,4.4,2.8,1,"IMF WEO, October 2026 projection","UN WPP 2024 trend (~2.8)"

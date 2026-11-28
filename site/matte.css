@@ -80,3 +80,34 @@ pre code a { display: none; }
 div.sourceCode, pre.sourceCode, pre code { overflow: visible !important; white-space: pre-wrap !important; }
 pre code > span { white-space: pre-wrap !important; }
 pre code span.co { font-style: normal !important; }
+
+/* charts: inline SVG, no scripts. series hues validated (dataviz validator, dark, on --bg) */
+:root { --s1: #4f85c2; --s2: #c3893f; }
+figure.chart { margin: 3.2em auto 3.4em; max-width: 480px; }
+figure.chart svg { display: block; width: 100%; height: auto; overflow: visible; font-family: var(--mono); }
+figure.chart figcaption { margin-top: 12px; font-family: var(--mono); font-size: .68rem; line-height: 1.6; letter-spacing: .03em; color: var(--mute); }
+.chart-svg .grid { stroke: var(--rule); stroke-width: 1; }
+.chart-svg .grid.base { stroke: var(--mute); }
+.chart-svg .tick { fill: var(--mute); font-size: 11px; }
+.chart-svg .leg, .chart-svg .val { fill: var(--fg); font-size: 12px; }
+.chart-svg .val.sm { font-size: 10.5px; fill: var(--dim); }
+.chart-svg .note { fill: var(--dim); font-size: 10.5px; font-style: normal; }
+.chart-svg .line { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.chart-svg .line.gap { stroke-dasharray: 1 4; }
+.chart-svg .line.s1 { stroke: var(--s1); }
+.chart-svg .line.s2 { stroke: var(--s2); }
+.chart-svg .dot { stroke: var(--bg); stroke-width: 2; }
+.chart-svg .dot.s1, .chart-svg .sw.s1, .chart-svg .bar.s1 { fill: var(--s1); }
+.chart-svg .dot.s2, .chart-svg .sw.s2, .chart-svg .bar.s2 { fill: var(--s2); }
+.chart-svg .bar.proj { fill: none; stroke-width: 1.5; }
+.chart-svg .bar.proj.s1 { stroke: var(--s1); }
+.chart-svg .bar.proj.s2 { stroke: var(--s2); }
+.chart-svg .annot { stroke: var(--mute); stroke-width: 1; }
+.chart-svg .leader { stroke: var(--mute); stroke-width: 1; fill: none; }
+.chart-svg .hit { fill: transparent; }
+.chart-svg .hit:hover { fill: rgba(222, 220, 213, .05); }
+
+/* sources */
+.sources { margin: 16vh 0 0; padding-top: 14px; border-top: 1px solid var(--rule); font-family: var(--mono); font-size: .68rem; line-height: 1.7; color: var(--mute); }
+.sources p { margin: 0 0 .6em; }
+.sources a { color: var(--dim); }

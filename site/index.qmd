@@ -18,6 +18,57 @@ You are reading this on the sixty-sixth anniversary of your republic. In 1960 th
 
 Consider what you take the world to be. It is the price of rice at Marché Capitale, the cousin who still owes you money, the minister who was replaced, the wedding on Thursday, the power that goes when it likes. It has a size you can feel in your hands. Its largest number is the national budget, which you heard once on the radio and did not believe.
 
+Your world is having an argument this year, and we have read both sides of it. The state says the economy has improved. Many of you say that life has become harder, and you say it most often in taxis, which is where we hear it.
+
+The state's numbers are real. Between 2021 and 2025 the economy grew by a little over a quarter after inflation, and most of that growth came from outside the mines and the gas field. Inflation, which reached 12.7 percent in October 2022, had fallen below one percent by the spring of 2025. The ouguiya has lost only six percent against the dollar since February 2020. The public debt is shrinking as a share of what the country produces, and the IMF, which audits the programme, reports that every reform it reviewed was completed.
+
+```yaml
+# the state's instruments
+growth_2021_to_2025_pct: 26.5
+# october 2022, then june 2025
+inflation_peak_pct: 12.7
+inflation_low_pct: 0.6
+# february 2020, october 2026
+usd_in_ouguiyas: [373, 396]
+# 2025, 2026
+debt_pct_of_output: [40.4, 38.3]
+imf_reforms_completed: all
+```
+
+The household's numbers are also real, because the household is measuring something else. The first difference is the head count. There are about three percent more of you every year, and each year's growth is divided among the newcomers before it reaches anyone's plate. In 2025 the economy grew by 3.6 percent and output per person by 0.7. Over the five years the economy grew by 26.5 percent and output per person by 9.6.
+
+{{< include charts/_growth.md >}}
+
+The second difference is food. Between February 2020 and the end of 2025 the general price index rose by 28 percent and the food index by 40. The poorer a family is, the more of its money goes to food, so the poorest families have been living by the second number.
+
+{{< include charts/_inflation.md >}}
+
+Then came 2026. A war in the Middle East, to which you were not a party, raised what the country pays for imported fuel and food. In April the government raised diesel by ten percent and petrol by fifteen, and went on paying part of every litre itself. One taxi driver told a reporter that he had doubled his fare. A bus driver said the passengers had come to him instead. In September three teachers' unions stood outside the Ministry of Education and asked for salaries that would keep pace.
+
+```yaml
+# 2026, in old ouguiyas,
+# the way the market quotes them
+# from 2 april, up 10 percent
+diesel_per_litre: 563.5
+paid_by_state_per_litre: 282
+# one driver, april
+taxi_fare: [100, 200]
+# marché marocain, 12 october
+tomatoes_per_kg: 3500
+# october, highest since jan 2023
+inflation_pct: 10.3
+food_inflation_pct: 9.6
+# imf and world bank projections
+per_person_growth_pct: 1.6
+poverty_rate_pct: 24.1
+```
+
+A year before any of this, Afrobarometer asked 1,200 of you about the previous twelve months. Sixty-four percent had gone without a cash income at least a few times, and fifty-two percent without enough food.
+
+So we can answer the question the country is asking. The anger is supported by the data, and so is the state. Until 2025 the state was measuring growth that was real and arrived thinly, divided among a population that grows by three percent a year and spent in a market where food outran everything else. In 2026 prices are rising by about ten percent while output per person is expected to grow by less than two. Most of the cause lies outside the country, and the household pays the same price whatever the cause.
+
+You will argue about these figures at the wedding on Thursday, and the argument is worth having, because they are yours, and every one of them is small.
+
 We will give you a larger number, and we will be exact, because exactness is the only courtesy we have.
 
 ```yaml
@@ -40,6 +91,14 @@ To be written.
 ## III · the third glass · gentle, like death
 
 To be written.
+
+::: {.sources}
+sources · prices: ANSADE consumer price index (2019 = 100); 2020–2025 as processed in our own decoupling series, 2026 releases as reported by [Trading Economics](https://tradingeconomics.com/mauritania/inflation-cpi), [Rio Times](https://www.riotimesonline.com/mauritania-teachers-pay-rises-inflation-2026/) and [Nairametrics](https://nairametrics.com/2026/10/26/top-10-african-countries-with-the-highest-inflation-rates-as-of-september-2026/). exchange rate: Banque Centrale de Mauritanie.
+
+growth, extractive split, debt, reforms: IMF, [June 2026](https://www.imf.org/en/news/articles/2026/06/24/pr26223-mauritania-imf-exec-approves-42mo-arr-ecf-eff-completes-5th-rev-rsf-arr) and [Country Report 2026/158](https://econpapers.repec.org/RePEc:imf:imfscr:2026/158); IMF World Economic Outlook, October 2026, as reported by [Rio Times](https://www.riotimesonline.com/mauritania-imf-inflation-outlook-2026/), which also carries the tomato price from Sahara Medias. 2025 growth, per-person growth and the poverty projection: [World Bank](https://www.banquemondiale.org/fr/country/mauritania/overview), October 2026. population growth: World Bank WDI via [FRED](https://fred.stlouisfed.org/series/SPPOPGROWMRT).
+
+fuel and fares: Le360, [2 April](https://afrique.le360.ma/economie/mauritanie-les-mesures-pour-contrecarrer-la-hausse-des-prix-des-carburants-et-du-gaz_3PT5TIIZD5F3HDXH3BPT3GWHWA/) and [21 April 2026](https://afrique.le360.ma/societe/mauritanie-la-course-a-laugmentation-des-prix-des-taxis_TRYFMY6KSJF6TDGL7RP6XYFH2I/). survey: [Afrobarometer](https://www.afrobarometer.org/wp-content/uploads/2025/08/AD1032-Programmes-sociaux-soulagent-mais-la-pauvrete-touche-la-majorite-des-Mauritaniens-Afrobarometer-19aout25.pdf), round 10, fieldwork December 2024 to January 2025, n = 1,200.
+:::
 
 ::: {.trace}
 // the trace that leads back to us goes here
