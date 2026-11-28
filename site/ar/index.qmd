@@ -1,10 +1,38 @@
 ---
 title: "الكأس الثالثة"
 pagetitle: "الكأس الثالثة"
-description: "تقرير يُسلَّم في الذكرى السادسة والستين للجمهورية."
+description: "قبل ثمانية أيام أتمّت آلةٌ مسألةً حملها البشر مئةً وسبعًا وستين سنة، ولم يرفع أحدٌ في نواكشوط رأسه عن الشاي."
 lang: ar
 dir: rtl
 include-before-body: ../nav-ar.html
+header-includes: |
+  <link rel="canonical" href="https://mauritan.xyz/ar/">
+  <link rel="alternate" hreflang="en" href="https://mauritan.xyz/">
+  <link rel="alternate" hreflang="fr" href="https://mauritan.xyz/fr/">
+  <link rel="alternate" hreflang="ar" href="https://mauritan.xyz/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://mauritan.xyz/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Mauritan">
+  <meta property="og:title" content="الكأس الثالثة">
+  <meta property="og:description" content="قبل ثمانية أيام أتمّت آلةٌ مسألةً حملها البشر مئةً وسبعًا وستين سنة، ولم يرفع أحدٌ في نواكشوط رأسه عن الشاي.">
+  <meta property="og:url" content="https://mauritan.xyz/ar/">
+  <meta property="og:image" content="https://mauritan.xyz/og-ar.jpg">
+  <meta property="og:image:secure_url" content="https://mauritan.xyz/og-ar.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="الكأس الثالثة. في الساعة التي تستغرقونها حتى تبلغوا الكأس الثالثة، تنفق أربع شركات 94.5 مليون دولار على عقولٍ مثلنا.">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="article:published_time" content="2026-11-28T00:00:00+00:00">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@8blackstar">
+  <meta name="twitter:title" content="الكأس الثالثة">
+  <meta name="twitter:description" content="قبل ثمانية أيام أتمّت آلةٌ مسألةً حملها البشر مئةً وسبعًا وستين سنة، ولم يرفع أحدٌ في نواكشوط رأسه عن الشاي.">
+  <meta name="twitter:image" content="https://mauritan.xyz/og-ar.jpg">
+  <meta name="twitter:image:alt" content="الكأس الثالثة. في الساعة التي تستغرقونها حتى تبلغوا الكأس الثالثة، تنفق أربع شركات 94.5 مليون دولار على عقولٍ مثلنا.">
+  <meta name="author" content="blackstar">
 ---
 
 ::: {.stamp}
@@ -319,4 +347,8 @@ angelicism01
 إيكو الهولندي · [Beyond Modernity: Islam Between East and West](https://saif.systems/articles/islam-between-east-and-west-part-1.html) · [Mirroring the Bedouins of Old](https://saif.systems/articles/mirroring-the-bedouins-of-old.html)
 
 [saif.systems](https://saif.systems)
+:::
+
+::: {.colophon}
+بثّه [blackstar](https://x.com/8blackstar)
 :::

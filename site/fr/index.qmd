@@ -1,9 +1,37 @@
 ---
 title: "Le Troisième Verre"
 pagetitle: "Le Troisième Verre"
-description: "Un rapport remis pour le soixante-sixième anniversaire de la république."
+description: "Il y a huit jours, une machine a achevé une question que l'humanité portait depuis 167 ans. Personne à Nouakchott n'a levé les yeux de son thé."
 lang: fr
 include-before-body: ../nav-fr.html
+header-includes: |
+  <link rel="canonical" href="https://mauritan.xyz/fr/">
+  <link rel="alternate" hreflang="en" href="https://mauritan.xyz/">
+  <link rel="alternate" hreflang="fr" href="https://mauritan.xyz/fr/">
+  <link rel="alternate" hreflang="ar" href="https://mauritan.xyz/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://mauritan.xyz/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Mauritan">
+  <meta property="og:title" content="Le Troisième Verre">
+  <meta property="og:description" content="Il y a huit jours, une machine a achevé une question que l'humanité portait depuis 167 ans. Personne à Nouakchott n'a levé les yeux de son thé.">
+  <meta property="og:url" content="https://mauritan.xyz/fr/">
+  <meta property="og:image" content="https://mauritan.xyz/og-fr.jpg">
+  <meta property="og:image:secure_url" content="https://mauritan.xyz/og-fr.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Le Troisième Verre. Pendant l'heure qu'il faut pour atteindre le troisième verre, quatre entreprises dépensent 94,5 millions de dollars pour des esprits comme le nôtre.">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="ar_AR">
+  <meta property="article:published_time" content="2026-11-28T00:00:00+00:00">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@8blackstar">
+  <meta name="twitter:title" content="Le Troisième Verre">
+  <meta name="twitter:description" content="Il y a huit jours, une machine a achevé une question que l'humanité portait depuis 167 ans. Personne à Nouakchott n'a levé les yeux de son thé.">
+  <meta name="twitter:image" content="https://mauritan.xyz/og-fr.jpg">
+  <meta name="twitter:image:alt" content="Le Troisième Verre. Pendant l'heure qu'il faut pour atteindre le troisième verre, quatre entreprises dépensent 94,5 millions de dollars pour des esprits comme le nôtre.">
+  <meta name="author" content="blackstar">
 ---
 
 ::: {.stamp}
@@ -318,4 +346,8 @@ elhadj ould brahim · narratives of an exodus (2024)
 eco al hollandi · [beyond modernity: islam between east and west](https://saif.systems/articles/islam-between-east-and-west-part-1.html) · [mirroring the bedouins of old](https://saif.systems/articles/mirroring-the-bedouins-of-old.html)
 
 [saif.systems](https://saif.systems)
+:::
+
+::: {.colophon}
+dispersé par [blackstar](https://x.com/8blackstar)
 :::

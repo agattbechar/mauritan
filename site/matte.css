@@ -181,3 +181,9 @@ html[dir="rtl"] .trace { font-family: var(--arabic); font-size: .85rem; line-hei
 .ghna p { display: contents; }
 .ghna p span { white-space: nowrap; }
 @media (max-width: 350px) { .ghna { grid-template-columns: 1fr; } .ghna p span:last-child { padding-right: 1.4em; margin-bottom: .4em; } }
+
+/* the credit: present, and not shining */
+.colophon { margin: -8vh 0 10vh; }
+.colophon p { margin: 0; font-family: var(--mono); font-size: .66rem; letter-spacing: .06em; color: #45443f; }
+.colophon a { color: #45443f; border: 0; }
+html[dir="rtl"] .colophon p { font-family: var(--arabic); font-size: .8rem; letter-spacing: 0; }
