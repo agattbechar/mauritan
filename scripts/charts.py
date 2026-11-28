@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site" / "charts"
 MONTHS = "jan feb mar apr may jun jul aug sep oct nov dec".split()
 
-W = 360  # viewBox width: chosen so 12-unit text stays ~10px on a 316px phone column
+W = 320  # viewBox width ~ the text column on a 360px phone, so 1 unit ~ 1 css px there
 
 
 def num(s):
@@ -64,12 +64,12 @@ def inflation():
     n = len(rows)
 
     H = 270
-    L, R, T, B = 28, 306, 40, 236  # plot box; right margin holds the end labels
+    L, R, T, B = 26, W - 46, 40, 236  # plot box; right margin holds the end labels
     ymax = 20
     X = lambda i: L + (R - L) * i / (n - 1)
     Y = lambda v: B - (B - T) * v / ymax
 
-    o = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-labelledby="inf-t inf-d" class="chart-svg">',
+    o = [f'<svg viewBox="0 0 {W} {H}" width="{W}" height="{H}" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="inf-t inf-d" class="chart-svg">',
          '<title id="inf-t">Annual inflation in Mauritania, February 2021 to October 2026</title>',
          '<desc id="inf-d">Two lines: all prices and food. Both peak in October 2022 (12.7 and 20.0 percent), '
          'fall below 1 percent in early 2025, and climb again through 2026 to 10.3 and 9.6 percent in October.</desc>']
@@ -136,7 +136,7 @@ def inflation():
 
     # legend
     o.append(f'<path class="line s1" d="M{L},{14}h16"/><text class="leg" x="{L + 22}" y="18">all prices</text>')
-    o.append(f'<path class="line s2" d="M{L + 110},{14}h16"/><text class="leg" x="{L + 132}" y="18">food</text>')
+    o.append(f'<path class="line s2" d="M{L + 112},{14}h16"/><text class="leg" x="{L + 134}" y="18">food</text>')
 
     # hover layer: one band per month, native tooltip
     bw = (R - L) / (n - 1)
@@ -147,9 +147,8 @@ def inflation():
                  f'<title>{label_month(m)} · all prices {a}% · food {f}%</title></rect>')
     o.append("</svg>")
 
-    cap = ("annual inflation, percent, each month against the same month a year earlier · "
-           "ANSADE · dotted where we could not find a published month · the food line breaks where "
-           "our own series ends and the published annual rate begins, because the two do not join cleanly")
+    cap = ("annual inflation, %, each month against the same month a year earlier · ANSADE · "
+           "dotted: months we could not find · the food line breaks where two series do not join")
     wrap("\n".join(o), cap, "inflation")
 
 
@@ -168,9 +167,9 @@ def growth():
     Y = lambda v: B - (B - T) * (v - ymin) / (ymax - ymin)
     n = len(rows)
     gw = (R - L) / n
-    bw = 18
+    bw = 17
 
-    o = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-labelledby="gr-t gr-d" class="chart-svg">',
+    o = [f'<svg viewBox="0 0 {W} {H}" width="{W}" height="{H}" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="gr-t gr-d" class="chart-svg">',
          '<title id="gr-t">Real growth of the economy and of output per person, 2021 to 2026</title>',
          '<desc id="gr-d">Paired columns per year. The economy grew 0.7, 6.8, 6.8, 6.3 and 3.6 percent from 2021 to 2025, '
          'and is projected at 4.4 in 2026. Per person, after population growth of about 3 percent a year: '
@@ -197,11 +196,11 @@ def growth():
             o.append(f'<text class="note" x="{cx:.1f}" y="{B + 31}" text-anchor="middle">projected</text>')
 
     o.append(f'<rect class="sw s1" x="{L}" y="7" width="12" height="12" rx="2"/><text class="leg" x="{L + 18}" y="18">the economy</text>')
-    o.append(f'<rect class="sw s2" x="{L + 124}" y="7" width="12" height="12" rx="2"/><text class="leg" x="{L + 142}" y="18">per person</text>')
+    o.append(f'<rect class="sw s2" x="{L + 122}" y="7" width="12" height="12" rx="2"/><text class="leg" x="{L + 140}" y="18">per person</text>')
     o.append("</svg>")
 
-    cap = ("real growth, percent per year · IMF (economy), World Bank (population, about 3 percent a year) · "
-           "per person = economy divided by population")
+    cap = ("real growth, % per year · IMF (economy) · per person: divided by population growth "
+           "of about 3% a year, World Bank")
     wrap("\n".join(o), cap, "growth")
     return g, p, pp
 

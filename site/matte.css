@@ -4,6 +4,7 @@
 @font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2"); }
 
 :root {
+  color-scheme: dark;
   --bg: #1e1e1d;      /* darkly's #222, warmed and lowered */
   --fg: #dedcd5;      /* never pure white */
   --bright: #ece9e1;
@@ -84,11 +85,11 @@ pre code span.co { font-style: normal !important; }
 /* charts: inline SVG, no scripts. series hues validated (dataviz validator, dark, on --bg) */
 :root { --s1: #4f85c2; --s2: #c3893f; }
 figure.chart { margin: 3.2em auto 3.4em; max-width: 480px; }
-figure.chart svg { display: block; width: 100%; height: auto; overflow: visible; font-family: var(--mono); }
+figure.chart svg { display: block; width: 100%; height: auto; max-width: 100%; overflow: visible; font-family: var(--mono); -webkit-user-select: none; user-select: none; }
 figure.chart figcaption { margin-top: 12px; font-family: var(--mono); font-size: .68rem; line-height: 1.6; letter-spacing: .03em; color: var(--mute); }
 .chart-svg .grid { stroke: var(--rule); stroke-width: 1; }
 .chart-svg .grid.base { stroke: var(--mute); }
-.chart-svg .tick { fill: var(--mute); font-size: 11px; }
+.chart-svg .tick { fill: var(--dim); font-size: 11px; }
 .chart-svg .leg, .chart-svg .val { fill: var(--fg); font-size: 12px; }
 .chart-svg .val.sm { font-size: 10.5px; fill: var(--dim); }
 .chart-svg .note { fill: var(--dim); font-size: 10.5px; font-style: normal; }
@@ -105,7 +106,7 @@ figure.chart figcaption { margin-top: 12px; font-family: var(--mono); font-size:
 .chart-svg .annot { stroke: var(--mute); stroke-width: 1; }
 .chart-svg .leader { stroke: var(--mute); stroke-width: 1; fill: none; }
 .chart-svg .hit { fill: transparent; }
-.chart-svg .hit:hover { fill: rgba(222, 220, 213, .05); }
+@media (hover: hover) { .chart-svg .hit:hover { fill: rgba(222, 220, 213, .05); } }
 
 /* sources */
 .sources { margin: 16vh 0 0; padding-top: 14px; border-top: 1px solid var(--rule); font-family: var(--mono); font-size: .68rem; line-height: 1.7; color: var(--mute); }
