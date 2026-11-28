@@ -5,9 +5,9 @@ project:
     - grain.svg
     - fonts/
     - matte.css
-    - og-en.jpg
-    - og-fr.jpg
-    - og-ar.jpg
+    - flag-en.jpg
+    - flag-fr.jpg
+    - flag-ar.jpg
     - favicon.svg
     - apple-touch-icon.png
 

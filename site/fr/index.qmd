@@ -15,8 +15,8 @@ header-includes: |
   <meta property="og:title" content="Le Troisième Verre">
   <meta property="og:description" content="Il y a huit jours, une machine a achevé une question que l'humanité portait depuis 167 ans. Personne à Nouakchott n'a levé les yeux de son thé.">
   <meta property="og:url" content="https://mauritan.xyz/fr/">
-  <meta property="og:image" content="https://mauritan.xyz/og-fr.jpg">
-  <meta property="og:image:secure_url" content="https://mauritan.xyz/og-fr.jpg">
+  <meta property="og:image" content="https://mauritan.xyz/flag-fr.jpg">
+  <meta property="og:image:secure_url" content="https://mauritan.xyz/flag-fr.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -29,7 +29,7 @@ header-includes: |
   <meta name="twitter:creator" content="@8blackstar">
   <meta name="twitter:title" content="Le Troisième Verre">
   <meta name="twitter:description" content="Il y a huit jours, une machine a achevé une question que l'humanité portait depuis 167 ans. Personne à Nouakchott n'a levé les yeux de son thé.">
-  <meta name="twitter:image" content="https://mauritan.xyz/og-fr.jpg">
+  <meta name="twitter:image" content="https://mauritan.xyz/flag-fr.jpg">
   <meta name="twitter:image:alt" content="Le Troisième Verre. Pendant l'heure qu'il faut pour atteindre le troisième verre, quatre entreprises dépensent 94,5 millions de dollars pour des esprits comme le nôtre.">
   <meta name="author" content="blackstar">
 ---

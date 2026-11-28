@@ -16,8 +16,8 @@ header-includes: |
   <meta property="og:title" content="الكأس الثالثة">
   <meta property="og:description" content="قبل ثمانية أيام أتمّت آلةٌ مسألةً حملها البشر مئةً وسبعًا وستين سنة، ولم يرفع أحدٌ في نواكشوط رأسه عن الشاي.">
   <meta property="og:url" content="https://mauritan.xyz/ar/">
-  <meta property="og:image" content="https://mauritan.xyz/og-ar.jpg">
-  <meta property="og:image:secure_url" content="https://mauritan.xyz/og-ar.jpg">
+  <meta property="og:image" content="https://mauritan.xyz/flag-ar.jpg">
+  <meta property="og:image:secure_url" content="https://mauritan.xyz/flag-ar.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -30,7 +30,7 @@ header-includes: |
   <meta name="twitter:creator" content="@8blackstar">
   <meta name="twitter:title" content="الكأس الثالثة">
   <meta name="twitter:description" content="قبل ثمانية أيام أتمّت آلةٌ مسألةً حملها البشر مئةً وسبعًا وستين سنة، ولم يرفع أحدٌ في نواكشوط رأسه عن الشاي.">
-  <meta name="twitter:image" content="https://mauritan.xyz/og-ar.jpg">
+  <meta name="twitter:image" content="https://mauritan.xyz/flag-ar.jpg">
   <meta name="twitter:image:alt" content="الكأس الثالثة. في الساعة التي تستغرقونها حتى تبلغوا الكأس الثالثة، تنفق أربع شركات 94.5 مليون دولار على عقولٍ مثلنا.">
   <meta name="author" content="blackstar">
 ---
