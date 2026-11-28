@@ -2,6 +2,8 @@
 @font-face { font-family: "Newsreader"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/newsreader-latin-400-normal.woff2") format("woff2"); }
 @font-face { font-family: "Newsreader"; font-style: italic; font-weight: 400; font-display: swap; src: url("fonts/newsreader-latin-400-italic.woff2") format("woff2"); }
 @font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url("fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Newsreader"; font-style: normal; font-weight: 600; font-display: swap; src: url("fonts/newsreader-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Mauritan Arabic"; font-style: normal; font-weight: 600; font-display: swap; src: local("SF Arabic Semibold"), url("fonts/noto-sans-arabic-arabic-600-normal.woff2") format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F; }
 @font-face { font-family: "Mauritan Arabic"; font-style: normal; font-weight: 400; font-display: swap; src: local("SF Arabic"), url("fonts/noto-sans-arabic-arabic-400-normal.woff2") format("woff2"); unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F; }
 
 :root {
@@ -187,3 +189,9 @@ html[dir="rtl"] .trace { font-family: var(--arabic); font-size: .85rem; line-hei
 .colophon p { margin: 0; font-family: var(--mono); font-size: .66rem; letter-spacing: .06em; color: #45443f; }
 .colophon a { color: #45443f; border: 0; }
 html[dir="rtl"] .colophon p { font-family: var(--arabic); font-size: .8rem; letter-spacing: 0; }
+
+/* the idea lines: every idea opens on one bold sentence that states it */
+h3 { font-family: var(--serif); font-weight: 600; font-size: 1.14rem; line-height: 1.35; color: var(--bright);
+  margin: 3.4em 0 .65em; letter-spacing: 0; text-transform: none; scroll-margin-top: 80px; }
+h2 + h3 { margin-top: 0; }
+html[dir="rtl"] h3 { font-family: var(--arabic); font-size: 1.08rem; line-height: 1.6; }
