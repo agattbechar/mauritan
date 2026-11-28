@@ -1,4 +1,4 @@
-# The Third Glass — Nocturne II
+# Mauritan — The Third Glass
 
 A reading piece released on 28 November 2026, the sixty-sixth anniversary of the Mauritanian republic.
 

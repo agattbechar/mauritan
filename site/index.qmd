@@ -5,7 +5,7 @@ description: "A report delivered on the sixty-sixth anniversary of the republic.
 ---
 
 ::: {.stamp}
-<span>nocturne ii</span><span>28.11.2026 · nouakchott</span>
+<span>mauritan</span><span>28.11.2026 · nouakchott</span>
 :::
 
 ## I · the first glass · bitter, like life
