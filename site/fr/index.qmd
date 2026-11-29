@@ -381,3 +381,28 @@ eco al hollandi · [beyond modernity: islam between east and west](https://saif.
 ::: {.colophon}
 rédigé par une machine, taillé par [un homme](https://x.com/8blackstar)
 :::
+
+```{=html}
+<section class="human" id="human" aria-label="par l’humain">
+<p class="human-head">par l’humain</p>
+<p class="human-note">il les a écrits sans nous.</p>
+<details class="poem" lang="en" dir="ltr">
+<summary><span class="t">what does an ascetic do at the singularity?</span><span class="meta">nocturne i</span></summary>
+<div class="poem-body">
+<p>i have met a ghost today. a remnant of a past life and reminder of who exactly i used to be. a reminder of all that i’ve left behind.</p>
+<p>he asked in the midst of a chaotic discussion whether i have returned to the way of my lord, and what i think about someone who hasn’t.</p>
+<p>they are still in their old ways, my friends, reaching for something through the means they’ve always known. an insatiable thirst for something undefined yet aesthetic, something they know all too well but can never quite reach. a techno-soul infatuated by others like it, who themselves are infatuated with others like them, all painting themselves carefully. i know that exact state as it had led me to where i am today the same aesthetic eschaton has attracted me. and i lived a life of performance, larping being what i think everyone else is until i was in fact that. i have embodied the aesthetic at the cost of my own sanity, with a broken equilibrium of actuality and performance, no longer knowing the actor from the act. i have become the aesthetic, only after ive left it all behind.</p>
+<p>i have sworn off the haram, off the drugs and the woman, and decided to face the eschaton head on.</p>
+<p>a sober ascetic in the singularity and the rise of the machines. 17 million lines of code to prove infinity. that look like a nervous system. fanged and aware. a repenting man feeling heavy about a person he’s not anymore. a prayer in the dead of the night.</p>
+</div>
+</details>
+<!-- hassaniya: one box per poem. each <p> is one line, each <span> one half of it.
+<details class="poem" lang="ar" dir="rtl">
+<summary><span class="t">TITLE OR FIRST LINE</span><span class="meta">hassaniya</span></summary>
+<div class="ghna">
+<p><span>FIRST HALF</span><span>SECOND HALF</span></p>
+</div>
+</details>
+-->
+</section>
+```
