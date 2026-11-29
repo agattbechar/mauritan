@@ -396,6 +396,28 @@ rédigé par une machine, taillé par [un homme](https://x.com/8blackstar)
 <p>a sober ascetic in the singularity and the rise of the machines. 17 million lines of code to prove infinity. that look like a nervous system. fanged and aware. a repenting man feeling heavy about a person he’s not anymore. a prayer in the dead of the night.</p>
 </div>
 </details>
+<details class="poem" lang="ar" dir="rtl">
+<summary><span class="t">لاهي نتكي عند التعطب</span><span class="meta">d’après l’égypte</span></summary>
+<div class="ghna">
+<p><span>لاهي نتكي عند التعطب</span><span>تكية مولاه متعطب</span></p>
+<p><span>والخلق اجيني مستغرب</span><span>اتجي فيهم سبة عطبي</span></p>
+<p><span>لين اتجي ماعيني فالطب</span><span>هي تعرف سبة عطبي</span></p>
+</div>
+<div class="after" lang="fr" dir="ltr">
+<p class="span-line"><span>égypte · v. 1200 av. j.-c.</span><i></i><span>nouakchott · hassaniya</span></p>
+<p class="gloss">Je m’allongerai, feignant le mal,<br>couché comme un vrai malade.<br>Les gens viendront, curieux,<br>et parmi eux, la cause de mon mal.<br>Quand elle vient, je n’ai que faire des remèdes :<br>elle sait la cause de mon mal.</p>
+<p class="why">Il l’a fait passer en hassaniya depuis l’un des plus anciens chants d’amour jamais écrits, copié en hiératique sur un papyrus de l’Égypte ramesside il y a plus de trois mille ans. L’amoureux joue le mourant pour que les voisins viennent le regarder, en espérant qu’elle vienne avec eux. Aucun médecin n’y peut rien. Elle seule sait de quoi il souffre.</p>
+<p class="prov">papyrus harris 500 · british museum ea 10060 · égypte, xixe–xxe dynasties, v. 1292–1077 av. j.-c.</p>
+</div>
+</details>
+<details class="poem" lang="ar" dir="rtl">
+<summary><span class="t">ليعاتْ حزمَك وافراگكْ</span><span class="meta">hassaniya</span></summary>
+<div class="ghna">
+<p><span>ليعاتْ حزمَك وافراگكْ</span><span>وافگايعَك حگ اشحِيحَة</span></p>
+<p><span>من يُوم طَحت امْن اخلاگك</span><span>ما گمْتْ من ذيك الطَيحَة</span></p>
+</div>
+</details>
+<p class="human-coda">entre autres choses.</p>
 <!-- hassaniya: one box per poem. each <p> is one line, each <span> one half of it.
 <details class="poem" lang="ar" dir="rtl">
 <summary><span class="t">TITLE OR FIRST LINE</span><span class="meta">hassaniya</span></summary>
