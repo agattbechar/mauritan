@@ -150,6 +150,58 @@ figure.chart figcaption { margin-top: 12px; font-family: var(--mono); font-size:
 .langs .here { color: var(--fg); }
 .langs a[href="/ar/"], .langs .here:lang(ar) { text-transform: none; letter-spacing: 0; font-size: 1.05em; }
 
+/* plates: diagrams for the second and third glasses. inline SVG, no scripts, same geometry in every language */
+figure.plate { margin: 3.4em auto 3.6em; max-width: 480px; }
+figure.plate svg { display: block; width: 100%; height: auto; max-width: 100%; overflow: visible; direction: ltr; font-family: var(--mono); -webkit-user-select: none; user-select: none; }
+figure.plate figcaption { margin-top: 14px; font-family: var(--mono); font-size: .68rem; line-height: 1.6; letter-spacing: .03em; color: var(--mute); }
+.plate-svg .tx { fill: var(--fg); font-size: 11px; }
+.plate-svg .tx.sm { font-size: 9.6px; }
+.plate-svg .tx.big { font-size: 15px; }
+.plate-svg .tx.hd { font-size: 10.5px; letter-spacing: .16em; }
+.plate-svg .tx.zv { font-size: 10px; fill: var(--value); }
+.plate-svg .tx.dim { fill: var(--dim); }
+.plate-svg .tx.mute { fill: var(--mute); }
+.plate-svg .tx.val { fill: var(--value); }
+.plate-svg .tx.mrl { fill: var(--fg); letter-spacing: .14em; }
+.plate-svg .ln { stroke: var(--dim); stroke-width: 1; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.plate-svg .ln.fg { stroke: var(--fg); }
+.plate-svg .ln.mute { stroke: var(--mute); }
+.plate-svg .ln.rule, .plate-svg .ln.bars { stroke: var(--rule); }
+.plate-svg .ln.ac { stroke: var(--s1); stroke-width: 1.5; }
+.plate-svg .ln.leader { stroke: var(--rule); stroke-dasharray: 1 3; }
+.plate-svg .ln.wave { stroke: var(--s1); stroke-width: 1.4; }
+.plate-svg .ln.lin { stroke: var(--s2); stroke-width: 1.1; opacity: .7; }
+.plate-svg .ln.dash { stroke: var(--mute); stroke-dasharray: 3 3; }
+.plate-svg .ln.cutl { stroke: var(--rule); stroke-dasharray: 1 3; }
+.plate-svg .ln.route { stroke: var(--s1); stroke-width: 1.6; }
+.plate-svg .ln.spiral { stroke: var(--mute); stroke-width: 1; }
+.plate-svg .strip { fill: rgba(222, 220, 213, .025); }
+.plate-svg .z0 { fill: var(--bright); }
+.plate-svg .z1 { fill: var(--bg); stroke: var(--bright); stroke-width: 1.2; }
+.plate-svg .px { fill: var(--s1); opacity: .34; }
+.plate-svg .lab-bg { fill: var(--bg); opacity: .9; }
+.plate-svg .encl { fill: rgba(222, 220, 213, .05); stroke: var(--dim); stroke-width: 1; }
+.plate-svg .state { fill: rgba(222, 220, 213, .05); stroke: var(--dim); stroke-width: 1; }
+.plate-svg .lin.thin { fill: rgba(195, 137, 63, .14); stroke: var(--s2); stroke-width: .8; opacity: .7; }
+.plate-svg .bound { fill: none; stroke: var(--mute); stroke-width: 1; stroke-dasharray: 4 4; }
+.plate-svg .sum { fill: var(--bg); stroke: var(--fg); stroke-width: 1.2; }
+.plate-svg .box { fill: var(--bg); stroke: var(--fg); stroke-width: 1.2; }
+.plate-svg .box.ac { stroke: var(--s1); stroke-width: 1.6; }
+.plate-svg .box.dim { stroke: var(--mute); }
+.plate-svg .node { fill: var(--bg); stroke: var(--fg); stroke-width: 1.1; }
+.plate-svg .you { fill: var(--s2); }
+.plate-svg .core { fill: var(--fg); }
+.plate-svg .mpx { fill: var(--dim); opacity: .75; }
+.plate-svg .land { fill: rgba(222, 220, 213, .025); stroke: var(--rule); stroke-width: .8; }
+.plate-svg .land.mr { fill: rgba(222, 220, 213, .07); stroke: var(--fg); stroke-width: 1.1; }
+.plate-svg .ribat { fill: rgba(79, 133, 194, .12); stroke: var(--s1); stroke-width: 1; stroke-dasharray: 3 3; }
+.plate-svg .town { fill: var(--bg); stroke: var(--fg); stroke-width: 1.2; }
+.plate-svg .town.ac { fill: var(--s1); stroke: var(--s1); }
+html[dir="rtl"] figure.plate figcaption { font-family: var(--arabic); font-size: .82rem; letter-spacing: 0; line-height: 1.8; }
+html[dir="rtl"] .plate-svg .tx:not(.num) { font-family: var(--arabic); font-size: 12.5px; letter-spacing: 0; }
+html[dir="rtl"] .plate-svg .tx.sm:not(.num) { font-size: 11px; }
+html[dir="rtl"] .plate-svg .tx.zv { font-family: "JetBrains Mono", var(--arabic); }
+
 /* charts keep their own geometry in every language */
 figure.chart svg { direction: ltr; }
 
